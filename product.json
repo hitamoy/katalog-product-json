@@ -1,0 +1,26 @@
+[
+  {
+    "merk": "Rolex",
+    "harga": 3000000,
+    "status": true,
+    "gambar": "https://picsum.photos/200?1"
+  },
+  {
+    "merk": "Casio",
+    "harga": 1500000,
+    "status": false,
+    "gambar": "https://picsum.photos/200?2"
+  },
+  {
+    "merk": "Seiko",
+    "harga": 2000000,
+    "status": true,
+    "gambar": "https://picsum.photos/200?3"
+  },
+  {
+    "merk": "Fossil",
+    "harga": 2500000,
+    "status": true,
+    "gambar": "https://picsum.photos/200?4"
+  }
+]
